@@ -17,19 +17,20 @@
 <body>
 <main>
 <h1>Privacy Policy for Panic Pilot</h1>
-<p class="date">Last updated: December 25, 2026</p>
+<p class="date">Last updated: December 26, 2026</p>
 
 <p>This policy explains what happens to your information when you play Panic Pilot, an Android game made by PagsHQ ("we", "us"). If you have a question, email <a href="mailto:pagshqoffice@gmail.com">pagshqoffice@gmail.com</a>.</p>
 
 <h2>The short version</h2>
 <ul>
   <li>You do not need an account, and we do not ask for your name, email or phone number.</li>
-  <li>Your best score is saved on your device. We never receive it.</li>
+  <li>Your best score is saved on your device. We only see scores if they are part of a crash report.</li>
   <li>The game shows ads from Google AdMob. Google collects some device information to do this.</li>
+  <li>If something goes wrong, the game sends us a crash report through Google's Firebase Crashlytics so we can fix it.</li>
 </ul>
 
 <h2>Information saved on your device</h2>
-<p>The game saves your best score on your device. We do not have a server and cannot see it. If you use Android backup, Android may include it in the backup of your own Google account.</p>
+<p>The game saves your best score on your device. We do not have a server that collects it, but a crash report may include it (see Crash reports below). If you use Android backup, Android may include it in the backup of your own Google account.</p>
 
 <h2>Information collected through ads</h2>
 <p>The game uses Google AdMob to show ads. AdMob automatically collects and shares this information for advertising, analytics and fraud prevention:</p>
@@ -41,6 +42,17 @@
 </ul>
 <p>Google and its advertising partners may use this information to show ads based on your interests. This information is sent over an encrypted connection. We can see summary reports about ads, such as how many were shown, but these do not tell us who you are.</p>
 <p>Read more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Crash reports</h2>
+<p>The game uses Firebase Crashlytics, a Google service, to find and fix crashes and errors. It automatically collects:</p>
+<ul>
+  <li><strong>What went wrong</strong> and where in the game's code it happened</li>
+  <li><strong>Device and app details</strong>, such as your device model, Android version, game version and connection type</li>
+  <li><strong>When the game was opened</strong></li>
+  <li><strong>Recent game events</strong>, such as "paused" or "game over", and your scores</li>
+  <li><strong>Random IDs</strong> created for this installation of the game</li>
+</ul>
+<p>We use this information only to keep the game working properly. We do not add your name, email or phone number to these reports. This information is sent over an encrypted connection, and Google processes it for us. Read more: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Google Play</h2>
 <p>When the game opens, it asks Google Play whether a newer version is available. Google handles this under its own privacy policy. Google Play may also give us summary statistics and crash reports that do not name you.</p>
@@ -54,10 +66,11 @@
 
 <h2>How long information is kept</h2>
 <p>Your best score stays on your device until you clear the game's data or uninstall the game. Google decides how long it keeps information collected through ads, as described in its <a href="https://policies.google.com/technologies/retention">data retention policy</a>.</p>
+<p>Firebase Crashlytics keeps crash reports and the IDs linked to them for 90 days, then begins removing them.</p>
 <p>If you email us, we keep your message only as long as needed to help you. You can ask us to delete it at any time.</p>
 
 <h2>Sharing</h2>
-<p>We do not sell your personal information for money. Information is shared with Google and its advertising partners through AdMob, as described above. We may also share information we hold if the law requires it.</p>
+<p>We do not sell your personal information for money. Information is shared with Google and its advertising partners through AdMob, as described above. Crash reports are processed by Google through Firebase Crashlytics. We may also share information we hold if the law requires it.</p>
 
 <h2>Children</h2>
 <p>Panic Pilot is made for players aged 13 and over. It is not directed at children under 13, and we do not knowingly collect their personal information. If you believe a child has sent us personal information, email us and we will delete it.</p>
